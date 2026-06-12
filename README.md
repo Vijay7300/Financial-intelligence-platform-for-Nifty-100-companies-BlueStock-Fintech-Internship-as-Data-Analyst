@@ -1,0 +1,2 @@
+# Financial-intelligence-platform-for-Nifty-100-companies-BlueStock-Fintech-Internship-as-Data-Analyst
+Developed a financial intelligence platform for Nifty 100 companies during my Data Analyst Internship at BlueStock Fintech. Conducted financial data analysis, built machine learning pipelines in Python, and designed interactive Power BI dashboards to generate actionable investment insights and support data-driven decision-making.
